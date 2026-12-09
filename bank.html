@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canara Secure Banking - Educational Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-banner">⚠ CYBER SECURITY EXHIBITION — EDUCATIONAL DEMO</div>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark">C</div>
+      <div><h2>CANARA</h2><p>SECURE BANKING DEMO</p></div>
+    </div>
+    <span class="demo-status">🔒 Demo environment</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <span class="eyebrow">DIGITAL BANKING AWARENESS</span>
+      <h1>Welcome to Digital Banking</h1>
+      <p>Experience a simulated banking login and learn how to spot phishing.</p>
+    </section>
+
+    <section class="login-card">
+      <div class="card-icon">🔐</div>
+      <h2>Internet Banking Login</h2>
+      <p class="subheading">Educational login simulation</p>
+
+      <form id="loginForm">
+        <label for="username">User ID</label>
+        <input id="username" type="text" placeholder="Enter any demo User ID"
+               autocomplete="off" required>
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter any dummy password"
+               autocomplete="off" required>
+
+        <button type="submit">LOGIN SECURELY <span>→</span></button>
+      </form>
+
+      <p class="forgot">Forgot User ID or Password?</p>
+      <div class="safety-note">🛡️ <span>This is a simulated banking page. Never enter real banking credentials.</span></div>
+    </section>
+
+    <section class="features">
+      <article class="feature">
+        <div>🔎</div><h3>Stay Alert</h3>
+        <p>Check the website address carefully before logging in.</p>
+      </article>
+      <article class="feature">
+        <div>🛡️</div><h3>Stay Protected</h3>
+        <p>Never share your OTP, PIN or banking password.</p>
+      </article>
+      <article class="feature">
+        <div>⚠️</div><h3>Avoid Phishing</h3>
+        <p>Do not open suspicious links or unexpected messages.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Cyber Security Awareness Project</strong>
+    <span>Independent educational simulation — not affiliated with Canara Bank.</span>
+  </footer>
+
+  <div class="overlay" id="resultOverlay" role="dialog" aria-modal="true"
+       aria-labelledby="resultTitle">
+    <section class="result-card">
+      <div class="warning-icon">⚠️</div>
+      <p class="result-label">PHISHING AWARENESS SIMULATION</p>
+      <h2 id="resultTitle">YOU HAVE BEEN PHISHED!</h2>
+      <h3>This was a demonstration — no details were collected.</h3>
+      <p class="result-copy">
+        Fake websites can imitate trusted services to trick people.
+        Always pause and verify a website before entering sensitive information.
+      </p>
+      <div class="lesson">
+        <h3>How can you protect yourself?</h3>
+        <ul>
+          <li>Check the website address carefully.</li>
+          <li>Never share your OTP, PIN or password.</li>
+          <li>Avoid clicking unknown or unexpected links.</li>
+          <li>Use your bank's official app or website.</li>
+          <li>Report suspicious messages to the appropriate service.</li>
+        </ul>
+      </div>
+      <button type="button" id="resetBtn">TRY AGAIN</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
